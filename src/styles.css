@@ -1,0 +1,38 @@
+:root { color: #202124; background: #f4f0e8; font-family: Inter, Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, input { font: inherit; }
+button { align-items: center; border: 0; cursor: pointer; display: inline-flex; gap: 8px; justify-content: center; }
+button:disabled { cursor: not-allowed; opacity: 0.48; }
+.app-shell { align-items: center; background: linear-gradient(135deg, rgba(255,255,255,.82), rgba(244,240,232,.72)), radial-gradient(circle at 20% 10%, rgba(48,122,96,.2), transparent 34%), radial-gradient(circle at 86% 78%, rgba(201,78,62,.16), transparent 31%); display: flex; min-height: 100vh; padding: 32px; }
+.game-panel { background: rgba(255,255,255,.94); border: 1px solid rgba(42,50,44,.12); border-radius: 8px; box-shadow: 0 22px 70px rgba(40,41,35,.16); margin: 0 auto; max-width: 980px; padding: 28px; width: 100%; }
+.top-bar { align-items: center; display: flex; gap: 20px; justify-content: space-between; margin-bottom: 22px; }
+.eyebrow { color: #b24f38; font-size: .77rem; font-weight: 800; letter-spacing: 0; margin: 0 0 4px; text-transform: uppercase; }
+h1 { font-size: clamp(2rem, 5vw, 4.8rem); letter-spacing: 0; line-height: .95; margin: 0; }
+.icon-button, .start-button, .word-form button, .control-card button { background: #23372f; border-radius: 8px; color: #fff; min-height: 44px; padding: 0 16px; }
+.icon-button { white-space: nowrap; }
+.start-button { justify-self: start; }
+.setup-grid { display: grid; gap: 14px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.control-card { border: 1px solid #dde0d6; border-radius: 8px; display: grid; gap: 10px; padding: 16px; }
+label { color: #5d625a; font-size: .87rem; font-weight: 700; }
+input { background: #fbfcf8; border: 1px solid #cfd4c8; border-radius: 8px; min-height: 46px; outline: none; padding: 0 14px; width: 100%; }
+input:focus { border-color: #307a60; box-shadow: 0 0 0 3px rgba(48,122,96,.16); }
+.play-area { display: grid; gap: 16px; margin-top: 18px; }
+.status-strip, .players { display: grid; gap: 12px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.status-strip > div, .player { align-items: center; background: #f5f7f0; border: 1px solid #dfe3d7; border-radius: 8px; display: flex; justify-content: space-between; min-height: 52px; padding: 0 14px; }
+.status-strip > div { justify-content: flex-start; gap: 9px; }
+.status-strip .danger { background: #fff0ee; border-color: #efb0a3; color: #b43124; font-weight: 800; }
+.player.active { border-color: #307a60; box-shadow: inset 0 0 0 2px rgba(48,122,96,.24); }
+.player strong { color: #c94e3e; letter-spacing: 0; }
+.word-board { background: #1d2621; border-radius: 8px; color: #fff; min-height: 210px; padding: 24px; }
+.word-board p, .word-board span { color: #b9c5bc; margin: 0; }
+.word-board strong { display: block; font-size: clamp(2.4rem, 8vw, 7rem); letter-spacing: 0; line-height: 1.05; margin: 16px 0; overflow-wrap: anywhere; }
+.word-form { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr) auto; }
+.history { display: grid; gap: 8px; list-style: none; margin: 0; max-height: 170px; overflow: auto; padding: 0; }
+.history li { align-items: center; border-bottom: 1px solid #eceee7; display: flex; justify-content: space-between; min-height: 38px; }
+.history small { color: #6c746d; }
+.message { color: #b24f38; font-weight: 800; margin: 16px 0 0; }
+.winner-view { align-items: center; background: linear-gradient(145deg, rgba(35,55,47,.94), rgba(55,91,72,.94)); border-radius: 8px; color: #fff; display: flex; flex-direction: column; justify-content: center; min-height: 430px; text-align: center; }
+.winner-view p { font-size: 1.3rem; font-weight: 800; margin: 22px 0 4px; }
+.winner-view strong { font-size: clamp(4rem, 13vw, 10rem); letter-spacing: 0; line-height: .95; overflow-wrap: anywhere; }
+@media (max-width: 720px) { .app-shell { padding: 14px; } .game-panel { padding: 18px; } .top-bar, .setup-grid, .status-strip, .players, .word-form { grid-template-columns: 1fr; } .top-bar { align-items: stretch; display: grid; } .word-form { display: grid; } }
